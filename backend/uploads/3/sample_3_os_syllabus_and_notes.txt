@@ -1,0 +1,15 @@
+Course Code: CS302
+Subject: Operating Systems (OS)
+
+Unit 1: Process Management and CPU Scheduling
+An Operating System acts as an intermediary between computer hardware and user applications, managing CPU, memory, storage, and I/O devices. A Process is a program in execution consisting of text, data, heap, and stack segments, tracked by a Process Control Block (PCB).
+Process states include New, Ready, Running, Waiting (Blocked), and Terminated. Context Switching saves the CPU state of one process into its PCB and restores the state of another process.
+CPU Scheduling algorithms include First-Come First-Served (FCFS), Shortest Job First (SJF), Shortest Remaining Time First (SRTF), Priority Scheduling, Round Robin (RR) with time quantum, and Multilevel Feedback Queues (MLFQ). Turnaround time equals completion time minus arrival time; waiting time equals turnaround time minus burst time.
+
+Unit 2: Process Synchronization and Deadlocks
+A Critical Section is a segment of code accessing shared resources where race conditions can occur. Any solution to the critical section problem must satisfy Mutual Exclusion, Progress, and Bounded Waiting. Synchronization primitives include Mutex locks, Semaphores (wait/P and signal/V operations), and Monitors.
+A Deadlock occurs when a set of processes are permanently blocked holding resources needed by others. Four Coffman conditions must hold simultaneously for deadlock: Mutual Exclusion, Hold and Wait, No Preemption, and Circular Wait. Deadlock handling strategies include prevention, avoidance using the Banker's Algorithm, detection via resource-allocation graphs, and recovery through process termination or preemption.
+
+Unit 3: Memory Management and Virtual Memory
+Paging divides logical memory into fixed-size pages and physical memory into equal-sized frames, eliminating external fragmentation. The Page Table translates logical addresses to physical addresses, accelerated by a hardware cache called the Translation Lookaside Buffer (TLB).
+Virtual Memory enables execution of processes larger than physical RAM through Demand Paging. A Page Fault occurs when a referenced page is not present in memory. Page replacement algorithms include FIFO, Optimal (Belady's), and Least Recently Used (LRU). Thrashing occurs when a process spends more time swapping pages between disk and memory than executing instructions.

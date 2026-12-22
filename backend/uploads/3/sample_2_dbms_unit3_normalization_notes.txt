@@ -1,0 +1,19 @@
+Unit 3: Relational Database Design and Normalization
+
+Functional Dependencies
+A Functional Dependency (FD) denoted X -> Y holds on a relation schema R if two tuples agreeing on attribute set X must also agree on attribute set Y. Armstrong's Axioms form a sound and complete set of inference rules: Reflexivity, Augmentation, and Transitivity, from which Union, Decomposition, and Pseudotransitivity are derived.
+
+Normalization and Normal Forms
+Normalization is the systematic process of decomposing poorly designed relations to minimize data redundancy and eliminate insertion, update, and deletion anomalies.
+First Normal Form (1NF) requires that every attribute domain contains only atomic (indivisible) values, prohibiting repeating groups or nested tables.
+Second Normal Form (2NF) requires that a relation is in 1NF and every non-prime attribute is fully functionally dependent on every candidate key, eliminating partial dependencies.
+Third Normal Form (3NF) requires that a relation is in 2NF and contains no transitive dependencies of non-prime attributes on candidate keys; formally, for every non-trivial FD X -> Y, either X is a superkey or Y is a prime attribute.
+Boyce-Codd Normal Form (BCNF) is a stricter version of 3NF requiring that for every non-trivial functional dependency X -> Y, X must be a superkey. BCNF guarantees lossless-join decomposition and removes all redundancy caused by functional dependencies, though it may not always preserve every functional dependency.
+
+Unit 4: Transaction Management and Indexing
+
+ACID Properties
+A Transaction is a logical unit of database work that must satisfy the ACID properties. Atomicity guarantees that either all operations of the transaction succeed or none take effect (all-or-nothing execution). Consistency ensures a transaction transforms the database from one valid state to another while preserving integrity constraints. Isolation ensures concurrent transactions execute without interfering with each other's intermediate states. Durability guarantees that once a transaction commits, its updates persist even after system failures.
+
+B+ Tree Indexing
+A B+ Tree is a balanced multi-level index structure widely used in relational databases for efficient range queries and point lookups. All data pointers reside exclusively in leaf nodes, which are linked sequentially as a doubly or singly linked list to accelerate sequential range scans, while internal nodes store only search keys and child pointers to maximize fan-out and minimize disk I/O.

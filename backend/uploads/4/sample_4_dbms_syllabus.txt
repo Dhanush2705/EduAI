@@ -1,0 +1,18 @@
+Course Code: CS301
+Subject: Database Management Systems (DBMS)
+Credits: 4 | Semester: V
+
+Course Objectives:
+To introduce relational database concepts, SQL querying, normalization theory, transaction processing, concurrency control, and indexing techniques for scalable academic and enterprise systems.
+
+Unit 1: Introduction to Database Systems and ER Modeling
+Purpose of database systems versus file processing systems. Data independence (logical and physical). Three-schema architecture (internal, conceptual, external). Entity-Relationship (ER) model, entity sets, attributes, relationship sets, cardinality constraints, weak entities, and specialization/generalization.
+
+Unit 2: Relational Model and Structured Query Language (SQL)
+Relational algebra operations (selection, projection, union, set difference, Cartesian product, join, division). SQL Data Definition Language (DDL), Data Manipulation Language (DML), Data Query Language (DQL). Integrity constraints: primary key, foreign key, unique, check, and not null. Aggregate functions, GROUP BY, HAVING, nested subqueries, and views.
+
+Unit 3: Relational Database Design and Normalization
+Functional dependencies, Armstrong's axioms, closure of attribute sets, canonical cover. Lossless-join decomposition and dependency preservation. Normal forms: First Normal Form (1NF), Second Normal Form (2NF), Third Normal Form (3NF), Boyce-Codd Normal Form (BCNF), and Fourth Normal Form (4NF) with multivalued dependencies.
+
+Unit 4: Transaction Management, Concurrency Control and Indexing
+Transaction concept and ACID properties (Atomicity, Consistency, Isolation, Durability). Serializability: conflict serializability and view serializability. Two-Phase Locking (2PL), strict 2PL, deadlock prevention and detection (wait-for graph). Recovery systems and Write-Ahead Logging (WAL). File organization, B-Trees, B+ Trees, and static/dynamic hashing.
