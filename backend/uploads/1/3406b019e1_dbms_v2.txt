@@ -1,0 +1,2 @@
+Unit 1: Updated DBMS
+Indexing uses B+ Trees for fast range queries and sequential leaf scans.

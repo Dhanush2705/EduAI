@@ -1,0 +1,12 @@
+Unit 1: Introduction to Database Systems and ER Modeling
+
+Database Management System Overview
+A Database Management System (DBMS) is a software suite that enables users to define, create, maintain, and control access to structured data stored in a database. Unlike traditional file processing systems, a DBMS eliminates data redundancy, reduces inconsistency, enforces security constraints, and supports concurrent multi-user access with crash recovery.
+
+Three-Schema Architecture and Data Independence
+The ANSI-SPARC three-schema architecture separates user applications from the physical database into three levels: the Internal (Physical) Level describes how data is stored on disk using indexes and records; the Conceptual (Logical) Level describes what data is stored and the relationships among entities; and the External (View) Level presents customized subsets of data to specific user groups.
+Data Independence is the capacity to change a schema at one level without altering the schema at the next higher level. Physical Data Independence modifies internal storage structures without rewriting conceptual schemas. Logical Data Independence modifies the conceptual schema without rewriting application programs or external views.
+
+Entity-Relationship (ER) Model
+The ER model is a high-level conceptual data model representing real-world objects as Entities grouped into Entity Sets. Attributes describe entity properties and can be simple, composite, single-valued, multivalued, or derived. Relationships define associations among entities with mapping cardinalities including one-to-one, one-to-many, many-to-one, and many-to-many.
+A Weak Entity is an entity that lacks a primary key of its own and depends on an identifying strong entity for its existence, distinguished by a partial key (discriminator).
